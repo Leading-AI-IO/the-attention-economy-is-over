@@ -984,6 +984,14 @@ SNSとの因果関係を主張した。
 一方、キャンディス・オジャーズ（UC Irvine/デューク大学）は2024年の『Nature』誌の論評で、<br/>
 この因果主張は過大評価されており、逆因果（精神的に不調な若者がSNSをより多く使用する）の可能性を排除できていないと指摘した。
 
+（2026年11月29日追記）<br/>
+2026年9月8日、OECDは学習到達度調査PISA 2025の結果を公表した。<br/>
+OECD加盟国の読解力の平均は、2015年からの10年で28点下がり、PISA史上最低になった。<br/>
+OECDのマティアス・コーマン事務総長は公表にあたり、SNSに1日1時間を超えて費やす生徒の割合が、2022年からほぼ6ポイント増えたと述べた。<br/>
+ただしOECDは、成績の低下の原因がSNSだとは述べていない。<br/>
+事務総長が述べたのは、スクリーンを見る時間の増加と楽しみのための読書の減少が、読解力の低下と並んで進んだ、というところまでである。<br/>
+ここでも、相関は示され、因果は示されていない。
+
 本書の立場は明確だ。
 
 **人口レベルの相関は堅固である。しかし、因果関係の大きさは争われている。**
@@ -1007,6 +1015,10 @@ SNSとの因果関係を主張した。
    https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7108714/
 5. PMC. "Is the social media creating an anxious youth?" 2024.
    https://pmc.ncbi.nlm.nih.gov/articles/PMC11384441/
+6. OECD. "PISA 2025: Students' reading and mathematics performance declined sharply across the OECD." Press release, 8 September 2026.
+   https://www.oecd.org/en/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html
+7. OECD. "International launch of PISA 2025, remarks by OECD Secretary-General Mathias Cormann." 8 September 2026.
+   https://www.oecd.org/en/about/news/speech-statements/2026/09/international-launch-of-pisa-2025.html
 
 <br/>
 
