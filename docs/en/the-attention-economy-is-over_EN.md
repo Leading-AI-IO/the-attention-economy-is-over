@@ -984,6 +984,14 @@ On the other hand, Candice Odgers (UC Irvine/Duke University), in a 2024 comment
 argued that this causal claim is overstated and that the possibility of reverse causation
 (that mentally distressed youth use social media more) cannot be excluded.
 
+(Added November 29, 2026)<br/>
+On September 8, 2026, the OECD published the results of PISA 2025, its Programme for International Student Assessment.<br/>
+The average reading score across OECD countries fell by 28 points over the decade from 2015, the lowest average PISA has ever recorded.<br/>
+At the launch, OECD Secretary-General Mathias Cormann said that the share of students spending more than an hour a day on social media had risen by almost six percentage points since 2022.<br/>
+However, the OECD did not state that social media caused the decline.<br/>
+What the Secretary-General said was that more screen time and less reading for pleasure had gone hand in hand with weaker reading results.<br/>
+Here, too, a correlation is shown; causation is not.
+
 This book's position is clear.
 
 **The population-level correlation is robust. However, the magnitude of the causal relationship is contested.**
@@ -1007,6 +1015,10 @@ To depict structures means to distinguish, and show separately, the parts of the
    https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7108714/
 5. PMC. "Is the social media creating an anxious youth?" 2024.
    https://pmc.ncbi.nlm.nih.gov/articles/PMC11384441/
+6. OECD. "PISA 2025: Students' reading and mathematics performance declined sharply across the OECD." Press release, 8 September 2026.
+   https://www.oecd.org/en/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html
+7. OECD. "International launch of PISA 2025, remarks by OECD Secretary-General Mathias Cormann." 8 September 2026.
+   https://www.oecd.org/en/about/news/speech-statements/2026/09/international-launch-of-pisa-2025.html
 
 <br/>
 
